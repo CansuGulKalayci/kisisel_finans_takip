@@ -22,3 +22,6 @@ python main.py
 
 ## Teknolojiler
 Python 3, JSON, datetime
+
+## Ekran Görüntüleri
+![Özet](cıktı.png)
